@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "go-url-manager",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-02-08",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "go-url-manager-db",
+      "database_id": "87a052ff-98c4-42b7-a3d8-e3bc64f2fb92"
+    }
+  ]
+}
