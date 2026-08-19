@@ -2,6 +2,9 @@
 
 A URL shortener and redirect manager built for managing Google Maps review links, powered by [Hono](https://hono.dev/) and deployed on [Cloudflare Workers](https://workers.cloudflare.com/) with [D1 Database](https://developers.cloudflare.com/d1/).
 
+![Dashboard](dashboard.png)
+
+
 ## Features
 
 - **Short Link Generation**: Create shortened URLs that redirect to Google Maps reviews.
